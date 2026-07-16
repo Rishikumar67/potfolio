@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rishi Kumar | MCA Student, Data Analyst & ML Enthusiast</title>
+    <meta name="description" content="Portfolio of Rishi Kumar - MCA Candidate specializing in Python, SQL, Machine Learning, and Data Analytics. Check out my projects and internships.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Ambient background glow blobs -->
+    <div class="glow-bg">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">&lt;</span>Rishi<span class="logo-accent">.K /&gt;</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#about" class="nav-link active">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                
+                <!-- Mobile Menu Button -->
+                <button id="menu-btn" class="menu-toggle" aria-label="Open menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="badge-container">
+                        <span class="hero-badge">Welcome to my Digital Space</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text">Rishi Kumar</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        I am a <span id="typing-text"></span><span class="cursor">|</span>
+                    </h2>
+                    <p class="hero-description">
+                        MCA Candidate & Data Analyst specializing in building intelligent models, extracting valuable data insights, and solving real-world challenges using Python and Machine Learning.
+                    </p>
+                    <div class="hero-ctas">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    </div>
+                    <div class="hero-socials">
+                        <a href="mailto:rishikumar62777@gmail.com" class="social-link" title="Email">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        </a>
+                        <a href="https://linkedin.com/in/rishikumar77" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        </a>
+                        <a href="https://github.com/rishikumar77" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="visual-card">
+                        <div class="card-inner">
+                            <div class="profile-frame">
+                                <div class="profile-glow"></div>
+                                <!-- Canvas-based or CSS avatar -->
+                                <div class="profile-avatar">
+                                    <span class="avatar-text">RK</span>
+                                </div>
+                            </div>
+                            <div class="stats-pills">
+                                <div class="stat-pill stat-1 animate-float">
+                                    <span class="pill-dot blue"></span>
+                                    <span class="pill-text">Python / ML</span>
+                                </div>
+                                <div class="stat-pill stat-2 animate-float-delay">
+                                    <span class="pill-dot purple"></span>
+                                    <span class="pill-text">SQL Expert</span>
+                                </div>
+                                <div class="stat-pill stat-3 animate-float-slow">
+                                    <span class="pill-dot green"></span>
+                                    <span class="pill-text">MCA Fresher</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll Down">
+                    <span class="mouse">
+                        <span class="wheel"></span>
+                    </span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="container">
+                <div class="section-header scroll-trigger">
+                    <h2 class="section-title">About Me</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-info scroll-trigger">
+                        <h3>Who I Am</h3>
+                        <p class="lead-text">
+                            I am a motivated MCA student based in Jharkhand, passionate about bridging the gap between data and actionable solutions.
+                        </p>
+                        <p>
+                            With a strong analytical foundation acquired during my BCA degree and multiple hands-on internships, I specialize in predictive modeling, exploratory data analysis, and software development. I thrive on translating messy, real-world data into clear visualizations and efficient predictions.
+                        </p>
+                        <p>
+                            I have built robust machine learning pipelines, engineered features, and presented results in both academic evaluations and professional settings. I am actively looking for an entry-level opportunity to contribute to exciting data-driven projects.
+                        </p>
+                        
+                        <div class="personal-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Location:</span>
+                                <span class="detail-val">Pandav Nagar, Akshardham, Delhi</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Email:</span>
+                                <span class="detail-val"><a href="mailto:rishikumar62777@gmail.com">rishikumar62777@gmail.com</a></span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Phone:</span>
+                                <span class="detail-val">+91-8825368714</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Freelance/Full-time:</span>
+                                <span class="detail-val text-gradient-green">Available for Opportunities</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="education-timeline scroll-trigger">
+                        <h3>Education</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-date">2025 - 2027</span>
+                                    <h4>Master of Computer Applications (MCA)</h4>
+                                    <h5>IILM University, Greater Noida</h5>
+                                    <p>Deepening knowledge in advanced programming, algorithms, database management, and intelligent systems.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-date">2022 - 2025</span>
+                                    <h4>Bachelor of Computer Applications (BCA)</h4>
+                                    <h5>Sarala Birla University, Ranchi</h5>
+                                    <p>Graduated with strong foundations in computing, databases, object-oriented concepts, and basic web technologies.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-date">2021 - 2022</span>
+                                    <h4>12th Standard (Science)</h4>
+                                    <h5>Kendriya Vidyalaya Ramgarh</h5>
+                                    <p>Focused on Physics, Chemistry, Mathematics, and Computer Science.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-date">2020 - 2021</span>
+                                    <h4>10th Standard</h4>
+                                    <h5>Kendriya Vidyalaya Ramgarh</h5>
+                                    <p>Secondary education with high grades and interest in science and mathematics.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills" id="skills">
+            <div class="container">
+                <div class="section-header scroll-trigger">
+                    <h2 class="section-title">Technical Skills</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Programming -->
+                    <div class="skill-card scroll-trigger">
+                        <div class="card-icon blue-glow">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                        </div>
+                        <h3>Programming Languages</h3>
+                        <ul class="skills-list">
+                            <li>
+                                <div class="skill-info"><span>Python</span><span class="percentage">90%</span></div>
+                                <div class="progress-bar"><div class="progress" style="width: 90%; background: var(--accent-blue);"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info"><span>C++</span><span class="percentage">70%</span></div>
+                                <div class="progress-bar"><div class="progress" style="width: 70%; background: var(--accent-blue);"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info"><span>C</span><span class="percentage">65%</span></div>
+                                <div class="progress-bar"><div class="progress" style="width: 65%; background: var(--accent-blue);"></div></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Database & Tools -->
+                    <div class="skill-card scroll-trigger">
+                        <div class="card-icon purple-glow">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5V19A9 3 0 0 0 21 19V5"></path><path d="M3 12A9 3 0 0 0 21 12"></path></svg>
+                        </div>
+                        <h3>Database & Tools</h3>
+                        <ul class="skills-list">
+                            <li>
+                                <div class="skill-info"><span>MySQL & SQL</span><span class="percentage">85%</span></div>
+                                <div class="progress-bar"><div class="progress" style="width: 85%; background: var(--accent-purple);"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info"><span>Git & GitHub</span><span class="percentage">80%</span></div>
+                                <div class="progress-bar"><div class="progress" style="width: 80%; background: var(--accent-purple);"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info"><span>VS Code</span><span class="percentage">90%</span></div>
+                                <div class="progress-bar"><div class="progress" style="width: 90%; background: var(--accent-purple);"></div></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Data Science & AI -->
+                    <div class="skill-card scroll-trigger">
+                        <div class="card-icon green-glow">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9"></rect><rect x="14" y="3" width="7" height="5"></rect><rect x="14" y="12" width="7" height="9"></rect><rect x="3" y="16" width="7" height="5"></rect></svg>
+                        </div>
+                        <h3>AI & Analytics</h3>
+                        <ul class="skills-list">
+                            <li>
+                                <div class="skill-info"><span>Machine Learning (Scikit-learn)</span><span class="percentage">85%</span></div>
+                                <div class="progress-bar"><div class="progress" style="width: 85%; background: var(--accent-green);"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info"><span>Data Preprocessing & EDA (Pandas, NumPy)</span><span class="percentage">88%</span></div>
+                                <div class="progress-bar"><div class="progress" style="width: 88%; background: var(--accent-green);"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info"><span>Deep Learning (TensorFlow, PyTorch)</span><span class="percentage">60%</span></div>
+                                <div class="progress-bar"><div class="progress" style="width: 60%; background: var(--accent-green);"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info"><span>Data Structures & Algorithms (DSA)</span><span class="percentage">75%</span></div>
+                                <div class="progress-bar"><div class="progress" style="width: 75%; background: var(--accent-green);"></div></div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="experience" id="experience">
+            <div class="container">
+                <div class="section-header scroll-trigger">
+                    <h2 class="section-title">Internships</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="experience-timeline">
+                    <!-- Internship 1 -->
+                    <div class="exp-card scroll-trigger">
+                        <div class="exp-badge">June 2026 - July 2026</div>
+                        <div class="exp-header">
+                            <h3 class="exp-role">Data Analytics Intern</h3>
+                            <h4 class="exp-company text-gradient-blue">Codec Technologies Pvt. Ltd.</h4>
+                        </div>
+                        <p class="exp-meta">AICTE & ICAC Approved Internship Program</p>
+                        <ul class="exp-highlights">
+                            <li>Performed end-to-end Exploratory Data Analysis (EDA) on real-world datasets to identify business-critical trends, outliers, and relational patterns.</li>
+                            <li>Designed and built informative charts, graphs, and visual dashboards to simplify complex data relationships for executive reporting.</li>
+                            <li>Applied statistical techniques to ensure data cleanliness and consistency, maximizing reporting accuracy.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Internship 2 -->
+                    <div class="exp-card scroll-trigger">
+                        <div class="exp-badge">May 2025 - June 2025</div>
+                        <div class="exp-header">
+                            <h3 class="exp-role">AIML and Data Science Intern</h3>
+                            <h4 class="exp-company text-gradient-purple">Ybi Foundation</h4>
+                        </div>
+                        <p class="exp-meta">Hands-on ML Development Internship</p>
+                        <ul class="exp-highlights">
+                            <li>Acquired practical experience working with complex datasets, mastering preprocessing pipelines, cleaning missing information, and feature normalization.</li>
+                            <li>Utilized Python libraries like Pandas, NumPy, and Matplotlib to execute comprehensive data profiling and exploratory analysis.</li>
+                            <li>Trained and evaluated classical Machine Learning models (such as Linear Regression, Decision Trees, and Random Forests) using Scikit-learn.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Internship 3 -->
+                    <div class="exp-card scroll-trigger">
+                        <div class="exp-badge">June 2023 - July 2023</div>
+                        <div class="exp-header">
+                            <h3 class="exp-role">Data Science & ML Intern</h3>
+                            <h4 class="exp-company text-gradient-green">Ardent Computech Pvt. Ltd.</h4>
+                        </div>
+                        <p class="exp-meta">Project-Based Practical Learning</p>
+                        <ul class="exp-highlights">
+                            <li>Developed a robust Diabetes Prediction classifier model leveraging healthcare datasets.</li>
+                            <li>Cleaned clinical data, treated outliers, conducted class-balance assessments, and implemented categorization algorithms.</li>
+                            <li>Achieved significant model accuracy improvements by tuning hyperparameters and optimizing classifier configurations.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects" id="projects">
+            <div class="container">
+                <div class="section-header scroll-trigger">
+                    <h2 class="section-title">Projects</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="project-filters scroll-trigger">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="ml">Machine Learning</button>
+                    <button class="filter-btn" data-filter="analytics">Data Analytics</button>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card scroll-trigger" data-category="ml">
+                        <div class="project-img-wrapper">
+                            <div class="project-glow"></div>
+                            <div class="project-tag">Machine Learning</div>
+                            <div class="project-img-placeholder">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="project-svg-icon"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Smart Disease Prediction Model</h3>
+                            <p>An intelligent health system that predicts multiple potential medical conditions early and accurately from clinical patient records.</p>
+                            <div class="project-details-list">
+                                <span><strong>Preprocessing:</strong> Data cleaning & Feature engineering</span>
+                                <span><strong>Libraries:</strong> Pandas, NumPy, Scikit-learn, Matplotlib</span>
+                            </div>
+                            <div class="project-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Machine Learning</span>
+                                <span class="tag">Scikit-Learn</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#contact" class="proj-link secondary">Request Details</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card scroll-trigger" data-category="ml analytics">
+                        <div class="project-img-wrapper">
+                            <div class="project-glow"></div>
+                            <div class="project-tag">ML & Data Science</div>
+                            <div class="project-img-placeholder">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="project-svg-icon"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Diabetes Prediction Classifier</h3>
+                            <p>Developed during the Ardent internship, this model uses physiological metrics to classify whether a patient has diabetes.</p>
+                            <div class="project-details-list">
+                                <span><strong>Analysis:</strong> Hyperparameter tuning & model evaluation</span>
+                                <span><strong>Accuracy:</strong> Optimised via feature selection & parameter search</span>
+                            </div>
+                            <div class="project-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Classification</span>
+                                <span class="tag">Healthcare AI</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#contact" class="proj-link secondary">Request Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications, Workshops & Hobbies -->
+        <section class="achievements" id="achievements">
+            <div class="container">
+                <div class="achievements-grid">
+                    <!-- Certifications -->
+                    <div class="ach-col scroll-trigger">
+                        <h2 class="section-title text-left">Certifications</h2>
+                        <div class="title-underline left"></div>
+                        <div class="certifications-list">
+                            <div class="cert-item">
+                                <div class="cert-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                                </div>
+                                <div class="cert-info">
+                                    <h4>GenAI Powered Data Analytic Job Simulation</h4>
+                                    <p>TATA Forage (Simulation credentials verified)</p>
+                                </div>
+                            </div>
+                            <div class="cert-item">
+                                <div class="cert-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+                                </div>
+                                <div class="cert-info">
+                                    <h4>Python for Data Science</h4>
+                                    <p>Great Learning Academy</p>
+                                </div>
+                            </div>
+                            <div class="cert-item">
+                                <div class="cert-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+                                </div>
+                                <div class="cert-info">
+                                    <h4>Artificial Intelligence Core</h4>
+                                    <p>Edyoda Academy</p>
+                                </div>
+                            </div>
+                            <div class="cert-item">
+                                <div class="cert-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                                </div>
+                                <div class="cert-info">
+                                    <h4>Google Analytics for Beginners</h4>
+                                    <p>Google Analytics Academy</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Activities & Hobbies -->
+                    <div class="ach-col scroll-trigger">
+                        <h2 class="section-title text-left">Engagements & Hobbies</h2>
+                        <div class="title-underline left"></div>
+                        
+                        <div class="cards-stack">
+                            <!-- Activities -->
+                            <div class="stack-card">
+                                <h3>Seminars & Bootcamps</h3>
+                                <ul class="activities-list">
+                                    <li>
+                                        <span class="act-date">Feb 2026</span>
+                                        <p>Participated in **TEDx Murder Mystery** at IILM University</p>
+                                    </li>
+                                    <li>
+                                        <span class="act-date">Oct 2025</span>
+                                        <p>Completed intensive **Python Bootcamp** on LetsUpgrade</p>
+                                    </li>
+                                    <li>
+                                        <span class="act-date">Sept 2025</span>
+                                        <p>Recognized for **Blockchain+Exception** achievement, IILM University</p>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <!-- Hobbies -->
+                            <div class="stack-card hobby-card">
+                                <h3>Personal Interests</h3>
+                                <div class="hobby-content">
+                                    <div class="hobby-icon-bg">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                    </div>
+                                    <div class="hobby-details">
+                                        <h4>Spiritual & Cultural Exploration</h4>
+                                        <p>I enjoy travelling to Hindu temples, exploring new places, and experiencing culture and spirituality. This helps me find balance and continuous inspiration.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <div class="section-header scroll-trigger">
+                    <h2 class="section-title">Get in Touch</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info scroll-trigger">
+                        <h3>Let's Connect</h3>
+                        <p class="contact-desc">
+                            Have an opportunity, a project proposal, or just want to chat about Python, machine learning, or database design? Drop me a message or reach out via my coordinates!
+                        </p>
+
+                        <div class="contact-methods">
+                            <div class="method-item">
+                                <div class="method-icon blue-glow">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                </div>
+                                <div class="method-details">
+                                    <span>Email Me</span>
+                                    <a href="mailto:rishikumar62777@gmail.com">rishikumar62777@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <div class="method-item">
+                                <div class="method-icon purple-glow">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                                </div>
+                                <div class="method-details">
+                                    <span>LinkedIn Profile</span>
+                                    <a href="https://linkedin.com/in/rishikumar77" target="_blank" rel="noopener noreferrer">linkedin.com/in/rishikumar77</a>
+                                </div>
+                            </div>
+
+                            <div class="method-item">
+                                <div class="method-icon green-glow">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                                </div>
+                                <div class="method-details">
+                                    <span>Call Me</span>
+                                    <a href="tel:+918825368714">+91 88253 68714</a>
+                                </div>
+                            </div>
+
+                            <div class="method-item">
+                                <div class="method-icon blue-glow">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <div class="method-details">
+                                    <span>My Address</span>
+                                    <p>Pandav Nagar, Akshardham, Delhi, India</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper scroll-trigger">
+                        <!-- Glassmorphic contact form -->
+                        <form class="contact-form" id="contact-form">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" placeholder=" " required autocomplete="name">
+                                <label for="name">Your Name</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder=" " required autocomplete="email">
+                                <label for="email">Your Email</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="subject" name="subject" placeholder=" " required>
+                                <label for="subject">Subject</label>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" name="message" rows="5" placeholder=" " required></textarea>
+                                <label for="message">Message</label>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                <span>Send Message</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="send-icon"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                            </button>
+                        </form>
+                        <!-- Form feedback state -->
+                        <div class="form-feedback hidden" id="form-feedback">
+                            <div class="feedback-spinner"></div>
+                            <div class="feedback-message">
+                                <h3>Thank you, Rishi has received your message!</h3>
+                                <p>I will get back to you within 24 hours.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Rishi Kumar. All rights reserved.</p>
+            <div class="footer-socials">
+                <a href="https://linkedin.com/in/rishikumar77" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+                <span class="footer-separator">•</span>
+                <a href="https://github.com/rishikumar77" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+                <span class="footer-separator">•</span>
+                <a href="mailto:rishikumar62777@gmail.com" aria-label="Email">Email</a>
+            </div>
+            <p class="footer-tech">Designed & Built with HTML, CSS, and JS</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
