@@ -1319,6 +1319,9 @@ section {
 
 .project-links {
     margin-top: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-md);
 }
 
 .proj-link {
